@@ -817,7 +817,7 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="390" height="645"></canvas>
+  <canvas id="snow-canvas" width="390" height="753"></canvas>
   <canvas id="confetti-canvas" width="390" height="645"></canvas>
 
   <!-- Sticky Header -->
@@ -1364,7 +1364,7 @@
               ✏️ Modifica
             </button>
           </div>
-        </div><div class="vault-spot-card locked" id="spot-nov-30" style="left: 74%; top: 2600px;">
+        </div><div class="vault-spot-card unlocked" id="spot-nov-30" style="left: 74%; top: 2600px;">
           <div class="spot-name-tooltip">Sottosuolo 30 Nov: Il Portale Segreto per il Villaggio</div>
 
           <div class="spot-graphic-wrap">
@@ -1387,7 +1387,7 @@
 
           <div class="admin-spot-tools">
             <button class="admin-mini-btn" onclick="quickToggleUnlock('nov-30', event)">
-              🔒
+              🔓
             </button>
             <button class="admin-mini-btn" onclick="openEditModal('nov-30', event)">
               ✏️ Modifica
@@ -1405,19 +1405,20 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">⚙️</span>
-        <span id="s-badge-date">29 Novembre (Sottosuolo)</span>
+        <span id="s-badge-date">30 Novembre (Sottosuolo)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">L'Officina del Sottosuolo</h2>
+      <h2 class="modal-title" id="s-title">Il Portale Segreto per il Villaggio</h2>
 
-      <div class="modal-img-box" id="s-img-box" style="display: none;">
-        <img id="s-img" src="https://content.dambros.it/common/collections/products/78/95/789507f4-1919-46fa-ae38-37f4a25849f0.jpg" alt="Sorpresa">
+      <div class="modal-img-box" id="s-img-box" style="display: block;">
+        <img id="s-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiLH9P2VcC3opIeZCmYn1ZEOn1KAWIjSht4jGtxOv5TQ&amp;s=10" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">So che questo non è un periodo leggero. Non devi fare finta di niente e non devi avere fretta di sentirti diversa: io sono qui, accanto a te, qualunque cosa tu abbia bisogno di fare o di non fare
-Che questa canzone possa farti ricordare che non sei mai sola: siamo noi a decidere cosa far entrare e cosa lasciare andare, anche solo un pezzetto alla volta.</div>
+      <div class="modal-message" id="s-message">Ultimo giorno di questo anti-calendario: da domani tieni pronta e cerca di indovinare il mio regalo.
+Nel frattempo ripensa all’indizio che ti ho dato
+“ Sono dolce, amaro, caldo ed anche aromatico”</div>
 
-      <div id="s-link-box" style="display: block;">
+      <div id="s-link-box" style="display: none;">
         <a href="https://open.spotify.com/track/7eMhCwvOzrf5FdWDdnu3PP?si=SQ0YzZTiQDWRwxl9UFrcUQ&amp;utm_source=copy-link" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
           ✨ <span id="s-link-label">Apri la Sorpresa</span> ↗
         </a>
@@ -1452,10 +1453,10 @@ Che questa canzone possa farti ricordare che non sei mai sola: siamo noi a decid
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica L'Officina del Sottosuolo</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica Il Portale Segreto per il Villaggio</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="nov-29">
+        <input type="hidden" id="edit-day-id" value="nov-30">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1622,7 +1623,7 @@ Che questa canzone possa farti ricordare che non sei mai sola: siamo noi a decid
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="">
+  <div id="toast" class="show">
     <span id="toast-icon">✨</span>
     <span id="toast-text">Sei tornato alla visualizzazione Destinatario.</span>
   </div>
@@ -2050,10 +2051,10 @@ Che questa canzone possa farti ricordare che non sei mai sola: siamo noi a decid
     "day": 30,
     "month": "Nov",
     "zone": "underground",
-    "unlocked": false,
+    "unlocked": true,
     "title": "Il Portale Segreto per il Villaggio",
-    "message": "Casella segreta del 30 Novembre nella discarica sotterranea!",
-    "img": "",
+    "message": "Ultimo giorno di questo anti-calendario: da domani tieni pronta e cerca di indovinare il mio regalo.\nNel frattempo ripensa all’indizio che ti ho dato\n“ Sono dolce, amaro, caldo ed anche aromatico”",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiLH9P2VcC3opIeZCmYn1ZEOn1KAWIjSht4jGtxOv5TQ&s=10",
     "link": "",
     "linkLabel": ""
   },
@@ -2346,7 +2347,7 @@ Che questa canzone possa farti ricordare che non sei mai sola: siamo noi a decid
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1795917677188;
+    let EMBEDDED_DATA_TIMESTAMP = 1796034654407;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
