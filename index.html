@@ -817,7 +817,7 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="390" height="753"></canvas>
+  <canvas id="snow-canvas" width="402" height="660"></canvas>
   <canvas id="confetti-canvas" width="390" height="645"></canvas>
 
   <!-- Sticky Header -->
@@ -1431,12 +1431,12 @@ Nel frattempo ripensa all’indizio che ti ho dato
     <div class="modal-card" style="text-align: center;">
       <button class="modal-close-btn" onclick="closeModals()">✕</button>
 
-      <div style="font-size: 3.5rem; margin-bottom: 0.5rem;" id="locked-icon">⚙️🔒</div>
-      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">27 Nov - Chiusa</div>
+      <div style="font-size: 3.5rem; margin-bottom: 0.5rem;" id="locked-icon">🔒🏘️</div>
+      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">1 Dic - Chiusa</div>
 
-      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">Il Condotto delle Vecchie Lampadine</h2>
+      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">Lo Chalet della Cioccolata Fumante</h2>
 
-      <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;" id="locked-desc">Questa botola del sottosuolo è ancora sigillata.<br>Il creatore non l'ha ancora sbloccata!</p>
+      <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;" id="locked-desc">Questa casetta è ancora chiusa a chiave.<br>Torna a bussare presto!</p>
 
       <button class="btn btn-gold" onclick="closeModals()" style="margin: 0 auto;">
         Ho Capito 🎄
@@ -1453,10 +1453,10 @@ Nel frattempo ripensa all’indizio che ti ho dato
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica Il Portale Segreto per il Villaggio</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica Lo Chalet della Cioccolata Fumante</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="nov-30">
+        <input type="hidden" id="edit-day-id" value="dec-1">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -2063,9 +2063,9 @@ Nel frattempo ripensa all’indizio che ti ho dato
     "day": 1,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "Lo Chalet della Cioccolata Fumante",
-    "message": "Sorpresa del Giorno 1 di Dicembre nel Regno di Natale!",
+    "message": "Buon 1 dicembre poppy bella e buona caccia al regalo.\nTi adoro ogni giorno sempre di più.\nA parte tutto ecco il tuo indizio:\n\n“Sono un forestiero e vengo da un posto freddo, ma ho anima romantica”",
     "img": "https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&fit=crop&w=800&q=80",
     "link": "https://open.spotify.com/playlist/37i9dQZF1DX0A2zVdx8hw1",
     "linkLabel": "Ascolta la Canzone di Natale 🎶"
@@ -2347,7 +2347,7 @@ Nel frattempo ripensa all’indizio che ti ho dato
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796034654407;
+    let EMBEDDED_DATA_TIMESTAMP = 1796135760169;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
