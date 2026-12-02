@@ -817,8 +817,8 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="660"></canvas>
-  <canvas id="confetti-canvas" width="390" height="645"></canvas>
+  <canvas id="snow-canvas" width="402" height="768"></canvas>
+  <canvas id="confetti-canvas" width="402" height="767"></canvas>
 
   <!-- Sticky Header -->
   <header>
@@ -1404,23 +1404,21 @@
       <button class="modal-close-btn" onclick="closeModals()">✕</button>
 
       <div class="modal-badge-pill">
-        <span id="s-badge-icon">⚙️</span>
-        <span id="s-badge-date">30 Novembre (Sottosuolo)</span>
+        <span id="s-badge-icon">🎄</span>
+        <span id="s-badge-date">2 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">Il Portale Segreto per il Villaggio</h2>
+      <h2 class="modal-title" id="s-title">La Casa Tradizionale di Pan di Zenzero</h2>
 
-      <div class="modal-img-box" id="s-img-box" style="display: block;">
-        <img id="s-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiLH9P2VcC3opIeZCmYn1ZEOn1KAWIjSht4jGtxOv5TQ&amp;s=10" alt="Sorpresa">
+      <div class="modal-img-box" id="s-img-box" style="display: none;">
+        <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">Ultimo giorno di questo anti-calendario: da domani tieni pronta e cerca di indovinare il mio regalo.
-Nel frattempo ripensa all’indizio che ti ho dato
-“ Sono dolce, amaro, caldo ed anche aromatico”</div>
+      <div class="modal-message" id="s-message">“Anche se sono muto, faccio rumore”</div>
 
       <div id="s-link-box" style="display: none;">
-        <a href="https://open.spotify.com/track/7eMhCwvOzrf5FdWDdnu3PP?si=SQ0YzZTiQDWRwxl9UFrcUQ&amp;utm_source=copy-link" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
-          ✨ <span id="s-link-label">Apri la Sorpresa</span> ↗
+        <a href="https://open.spotify.com/playlist/37i9dQZF1DX0A2zVdx8hw1" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
+          ✨ <span id="s-link-label">Ascolta la Canzone di Natale 🎶</span> ↗
         </a>
       </div>
     </div>
@@ -1453,10 +1451,10 @@ Nel frattempo ripensa all’indizio che ti ho dato
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica Lo Chalet della Cioccolata Fumante</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Casa Tradizionale di Pan di Zenzero</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-1">
+        <input type="hidden" id="edit-day-id" value="dec-2">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -2075,9 +2073,9 @@ Nel frattempo ripensa all’indizio che ti ho dato
     "day": 2,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Casa Tradizionale di Pan di Zenzero",
-    "message": "Sorpresa del Giorno 2 di Dicembre nel Regno di Natale!",
+    "message": "“Anche se sono muto, faccio rumore”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2347,7 +2345,7 @@ Nel frattempo ripensa all’indizio che ti ho dato
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796135760169;
+    let EMBEDDED_DATA_TIMESTAMP = 1796220313161;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
