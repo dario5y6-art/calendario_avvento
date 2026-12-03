@@ -1430,9 +1430,9 @@
       <button class="modal-close-btn" onclick="closeModals()">✕</button>
 
       <div style="font-size: 3.5rem; margin-bottom: 0.5rem;" id="locked-icon">🔒🏘️</div>
-      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">1 Dic - Chiusa</div>
+      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">5 Dic - Chiusa</div>
 
-      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">Lo Chalet della Cioccolata Fumante</h2>
+      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">Il Municipio con Orologio a Campana</h2>
 
       <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;" id="locked-desc">Questa casetta è ancora chiusa a chiave.<br>Torna a bussare presto!</p>
 
@@ -1451,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica La Casa Tradizionale di Pan di Zenzero</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Bottega dei Balocchi di Legno</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-2">
+        <input type="hidden" id="edit-day-id" value="dec-3">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1621,7 +1621,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="show">
+  <div id="toast" class="">
     <span id="toast-icon">✨</span>
     <span id="toast-text">Sei tornato alla visualizzazione Destinatario.</span>
   </div>
@@ -2085,9 +2085,9 @@
     "day": 3,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Bottega dei Balocchi di Legno",
-    "message": "Sorpresa del Giorno 3 di Dicembre nel Regno di Natale!",
+    "message": "“Esisto da quasi tre secoli e ho visto cambiare epoche restando sempre al suo posto e non cambiando mai”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796220313161;
+    let EMBEDDED_DATA_TIMESTAMP = 1796290530538;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
