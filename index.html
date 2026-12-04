@@ -817,8 +817,8 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="768"></canvas>
-  <canvas id="confetti-canvas" width="402" height="767"></canvas>
+  <canvas id="snow-canvas" width="1366" height="892"></canvas>
+  <canvas id="confetti-canvas" width="1366" height="967"></canvas>
 
   <!-- Sticky Header -->
   <header>
@@ -1405,20 +1405,20 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">🎄</span>
-        <span id="s-badge-date">2 Dicembre (Villaggio)</span>
+        <span id="s-badge-date">4 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">La Casa Tradizionale di Pan di Zenzero</h2>
+      <h2 class="modal-title" id="s-title">La Casetta delle Fiabe d'Inverno</h2>
 
       <div class="modal-img-box" id="s-img-box" style="display: none;">
         <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">“Anche se sono muto, faccio rumore”</div>
+      <div class="modal-message" id="s-message">Ti offro la seguente sfida: se giochi e vinci oggi avrai doppio indizio, se perdi niente. Se rifiuti di giocare avrai solo un indizio scarno… A te la scelta poppy bella</div>
 
-      <div id="s-link-box" style="display: none;">
-        <a href="https://open.spotify.com/playlist/37i9dQZF1DX0A2zVdx8hw1" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
-          ✨ <span id="s-link-label">Ascolta la Canzone di Natale 🎶</span> ↗
+      <div id="s-link-box" style="display: block;">
+        <a href="https://mywordle.strivemath.com/?word=topci" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
+          ✨ <span id="s-link-label">Good Luck 🍀</span> ↗
         </a>
       </div>
     </div>
@@ -1451,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica La Bottega dei Balocchi di Legno</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Casetta delle Fiabe d'Inverno</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-3">
+        <input type="hidden" id="edit-day-id" value="dec-4">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1516,7 +1516,7 @@
 
       <form onsubmit="handleCreatorLogin(event)">
         <div style="position: relative; margin-bottom: 1.1rem;">
-          <input type="text" id="login-pin-input" class="form-control masked-pin-input" placeholder="••••••••" style="text-align: center; font-size: 1.3rem; letter-spacing: 4px; padding-right: 44px;" required="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true">
+          <input type="text" id="login-pin-input" class="form-control masked-pin-input revealed" placeholder="••••••••" style="text-align: center; font-size: 1.3rem; letter-spacing: 4px; padding-right: 44px;" required="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true">
           <button type="button" onclick="togglePinVisibility()" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #cbd5e1; cursor: pointer; font-size: 1.2rem; padding: 4px;" title="Mostra o nascondi codice">👁️</button>
         </div>
         <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center; padding: 0.8rem;">
@@ -2097,12 +2097,12 @@
     "day": 4,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Casetta delle Fiabe d'Inverno",
-    "message": "Sorpresa del Giorno 4 di Dicembre nel Regno di Natale!",
+    "message": "Ti offro la seguente sfida: se giochi e vinci oggi avrai doppio indizio, se perdi niente. Se rifiuti di giocare avrai solo un indizio scarno… A te la scelta poppy bella",
     "img": "",
-    "link": "",
-    "linkLabel": ""
+    "link": "https://mywordle.strivemath.com/?word=topci",
+    "linkLabel": "Good Luck 🍀"
   },
   {
     "id": "dec-5",
@@ -2345,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796290530538;
+    let EMBEDDED_DATA_TIMESTAMP = 1796374008945;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
