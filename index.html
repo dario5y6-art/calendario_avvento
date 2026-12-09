@@ -817,7 +817,7 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="660"></canvas>
+  <canvas id="snow-canvas" width="402" height="768"></canvas>
   <canvas id="confetti-canvas" width="402" height="660"></canvas>
 
   <!-- Sticky Header -->
@@ -1405,16 +1405,18 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">🎄</span>
-        <span id="s-badge-date">7 Dicembre (Villaggio)</span>
+        <span id="s-badge-date">9 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">Lo Chalet dei Caprioli e del Focolare</h2>
+      <h2 class="modal-title" id="s-title">La Casetta Svedese Rosso Falun</h2>
 
       <div class="modal-img-box" id="s-img-box" style="display: none;">
         <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">Sorpresa del Giorno 7 di Dicembre nel Regno di Natale!</div>
+      <div class="modal-message" id="s-message">Anche se hai capito il mio regalo, continuiamo a divertirci un altro po'
+
+“ Una parentesi di un paio d’ore in cui il telefono resta spento e il resto può aspettare“</div>
 
       <div id="s-link-box" style="display: none;">
         <a href="https://mywordle.strivemath.com/?word=topci" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
@@ -1430,9 +1432,9 @@
       <button class="modal-close-btn" onclick="closeModals()">✕</button>
 
       <div style="font-size: 3.5rem; margin-bottom: 0.5rem;" id="locked-icon">🔒🏘️</div>
-      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">7 Dic - Chiusa</div>
+      <div class="modal-badge-pill" style="margin: 0 auto 0.75rem;" id="locked-badge">9 Dic - Chiusa</div>
 
-      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">Lo Chalet dei Caprioli e del Focolare</h2>
+      <h2 class="modal-title" id="locked-title" style="font-size: 1.5rem;">La Casetta Svedese Rosso Falun</h2>
 
       <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;" id="locked-desc">Questa casetta è ancora chiusa a chiave.<br>Torna a bussare presto!</p>
 
@@ -1451,10 +1453,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica La Pasticceria dei Biscotti Caldi</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Casetta Svedese Rosso Falun</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-8">
+        <input type="hidden" id="edit-day-id" value="dec-9">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1621,9 +1623,9 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="show">
+  <div id="toast" class="">
     <span id="toast-icon">✨</span>
-    <span id="toast-text">💾 Casella salvata con successo!</span>
+    <span id="toast-text">Sei tornato alla visualizzazione Destinatario.</span>
   </div>
 
   <script>
@@ -2157,9 +2159,9 @@
     "day": 9,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Casetta Svedese Rosso Falun",
-    "message": "Sorpresa del Giorno 9 di Dicembre nel Regno di Natale!",
+    "message": "Anche se hai capito il mio regalo, continuiamo a divertirci un altro po'\n\n“ Una parentesi di un paio d’ore in cui il telefono resta spento e il resto può aspettare“",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2347,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796683770547;
+    let EMBEDDED_DATA_TIMESTAMP = 1796804431298;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
