@@ -817,7 +817,7 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="768"></canvas>
+  <canvas id="snow-canvas" width="402" height="660"></canvas>
   <canvas id="confetti-canvas" width="402" height="660"></canvas>
 
   <!-- Sticky Header -->
@@ -1405,22 +1405,20 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">🎄</span>
-        <span id="s-badge-date">9 Dicembre (Villaggio)</span>
+        <span id="s-badge-date">10 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">La Casetta Svedese Rosso Falun</h2>
+      <h2 class="modal-title" id="s-title">Il Rifugio dei Pattini sul Ghiaccio</h2>
 
       <div class="modal-img-box" id="s-img-box" style="display: none;">
         <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">Anche se hai capito il mio regalo, continuiamo a divertirci un altro po'
+      <div class="modal-message" id="s-message">Sorpresa del Giorno 10 di Dicembre nel Regno di Natale!</div>
 
-“ Una parentesi di un paio d’ore in cui il telefono resta spento e il resto può aspettare“</div>
-
-      <div id="s-link-box" style="display: none;">
-        <a href="https://mywordle.strivemath.com/?word=topci" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
-          ✨ <span id="s-link-label">Good Luck 🍀</span> ↗
+      <div id="s-link-box" style="display: block;">
+        <a href="https://variantdaily.com/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
+          ✨ <span id="s-link-label">Apri la Sorpresa</span> ↗
         </a>
       </div>
     </div>
@@ -1453,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica La Casetta Svedese Rosso Falun</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica Il Rifugio dei Pattini sul Ghiaccio</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-9">
+        <input type="hidden" id="edit-day-id" value="dec-10">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1623,9 +1621,9 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="">
+  <div id="toast" class="show">
     <span id="toast-icon">✨</span>
-    <span id="toast-text">Sei tornato alla visualizzazione Destinatario.</span>
+    <span id="toast-text">💾 Casella salvata con successo!</span>
   </div>
 
   <script>
@@ -2171,11 +2169,11 @@
     "day": 10,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "Il Rifugio dei Pattini sul Ghiaccio",
-    "message": "Sorpresa del Giorno 10 di Dicembre nel Regno di Natale!",
+    "message": "Spero che questo giochino ti possa intrattenere e finalmente tu possa rivelare la tua natura nerd\nNel frattempo ecco il tuo indizio 🙄\n\n“Potrai vedermi solo in un giorno di un santo particolare “",
     "img": "",
-    "link": "",
+    "link": "https://variantdaily.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
     "linkLabel": ""
   },
   {
@@ -2347,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1796804431298;
+    let EMBEDDED_DATA_TIMESTAMP = 1796856920888;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
