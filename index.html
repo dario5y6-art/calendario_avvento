@@ -818,7 +818,7 @@
 <body >
 
   <canvas id="snow-canvas" width="402" height="660"></canvas>
-  <canvas id="confetti-canvas" width="402" height="660"></canvas>
+  <canvas id="confetti-canvas" width="402" height="665"></canvas>
 
   <!-- Sticky Header -->
   <header>
@@ -1405,18 +1405,18 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">🎄</span>
-        <span id="s-badge-date">10 Dicembre (Villaggio)</span>
+        <span id="s-badge-date">13 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">Il Rifugio dei Pattini sul Ghiaccio</h2>
+      <h2 class="modal-title" id="s-title">La Dimora Nordica in Legno Scuro</h2>
 
       <div class="modal-img-box" id="s-img-box" style="display: none;">
         <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">Sorpresa del Giorno 10 di Dicembre nel Regno di Natale!</div>
+      <div class="modal-message" id="s-message">Sorpresa del Giorno 13 di Dicembre nel Regno di Natale!</div>
 
-      <div id="s-link-box" style="display: block;">
+      <div id="s-link-box" style="display: none;">
         <a href="https://variantdaily.com/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
           ✨ <span id="s-link-label">Apri la Sorpresa</span> ↗
         </a>
@@ -1451,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica La Grande Cattedrale del Villaggio</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Dimora Nordica in Legno Scuro</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-12">
+        <input type="hidden" id="edit-day-id" value="dec-13">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1621,7 +1621,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="show">
+  <div id="toast" class="">
     <span id="toast-icon">✨</span>
     <span id="toast-text">💾 Casella salvata con successo!</span>
   </div>
@@ -2205,9 +2205,9 @@
     "day": 13,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Dimora Nordica in Legno Scuro",
-    "message": "Sorpresa del Giorno 13 di Dicembre nel Regno di Natale!",
+    "message": "“ Scappa, scappa Stefy da me o ti raggiungo”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1797030368574;
+    let EMBEDDED_DATA_TIMESTAMP = 1797179853928;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
