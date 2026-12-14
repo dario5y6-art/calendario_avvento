@@ -1451,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica Il Mulino a Vento della Neve</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica La Locanda della Cannella e Spezie</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-14">
+        <input type="hidden" id="edit-day-id" value="dec-15">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1621,9 +1621,9 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="">
+  <div id="toast" class="show">
     <span id="toast-icon">✨</span>
-    <span id="toast-text">Sei tornato alla visualizzazione Destinatario.</span>
+    <span id="toast-text">💾 Casella salvata con successo!</span>
   </div>
 
   <script>
@@ -2229,9 +2229,9 @@
     "day": 15,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Locanda della Cannella e Spezie",
-    "message": "Sorpresa del Giorno 15 di Dicembre nel Regno di Natale!",
+    "message": "“ Mi puoi leccare come fossi un bastoncino di zucchero e spaccarti i denti come un confetto”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1797202900064;
+    let EMBEDDED_DATA_TIMESTAMP = 1797291129968;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
