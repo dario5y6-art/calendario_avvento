@@ -817,7 +817,7 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="659"></canvas>
+  <canvas id="snow-canvas" width="402" height="660"></canvas>
   <canvas id="confetti-canvas" width="402" height="768"></canvas>
 
   <!-- Sticky Header -->
@@ -1451,10 +1451,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica Il Grande Albero delle Meraviglie</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica Il Rifugio dei Larici Innevati</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-20">
+        <input type="hidden" id="edit-day-id" value="dec-21">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1621,7 +1621,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="">
+  <div id="toast" class="show">
     <span id="toast-icon">✨</span>
     <span id="toast-text">💾 Casella salvata con successo!</span>
   </div>
@@ -2301,9 +2301,9 @@
     "day": 21,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "Il Rifugio dei Larici Innevati",
-    "message": "Sorpresa del Giorno 21 di Dicembre nel Regno di Natale!",
+    "message": "“ Sovrani, principi e nobili mi hanno visto ed ora è il tuo momento per potermi ammirare con il tuo davi”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2345,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1797720542653;
+    let EMBEDDED_DATA_TIMESTAMP = 1797806058576;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
