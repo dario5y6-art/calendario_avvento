@@ -817,8 +817,8 @@
 </head>
 <body >
 
-  <canvas id="snow-canvas" width="402" height="660"></canvas>
-  <canvas id="confetti-canvas" width="402" height="768"></canvas>
+  <canvas id="snow-canvas" width="1366" height="892"></canvas>
+  <canvas id="confetti-canvas" width="1366" height="892"></canvas>
 
   <!-- Sticky Header -->
   <header>
@@ -1405,16 +1405,21 @@
 
       <div class="modal-badge-pill">
         <span id="s-badge-icon">🎄</span>
-        <span id="s-badge-date">17 Dicembre (Villaggio)</span>
+        <span id="s-badge-date">23 Dicembre (Villaggio)</span>
       </div>
 
-      <h2 class="modal-title" id="s-title">L'Atelier dei Doni Incantati</h2>
+      <h2 class="modal-title" id="s-title">L'Osservatorio delle Nevi Eterne</h2>
 
       <div class="modal-img-box" id="s-img-box" style="display: none;">
         <img id="s-img" src="https://images.unsplash.com/photo-1543258103-a62bdc069871?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sorpresa">
       </div>
 
-      <div class="modal-message" id="s-message">Sorpresa del Giorno 17 di Dicembre nel Regno di Natale!</div>
+      <div class="modal-message" id="s-message">Oggi il regalo ce lo scambiamo in anticipo e per questo ti darò il mio ultimo indizio:
+
+“Non è un’impresa da fare in solitaria,
+serve un complice che condivida l’aria:
+chi sia il prescelto non è certo un mistero,
+basta che ti volti e hai l’indizio vero”</div>
 
       <div id="s-link-box" style="display: none;">
         <a href="https://variantdaily.com/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio" target="_blank" rel="noopener noreferrer" class="modal-link-btn" id="s-link-btn">
@@ -1451,10 +1456,10 @@
         <span>✏️ Modifica Casella</span>
       </div>
 
-      <h2 class="modal-title" id="edit-modal-title">Modifica Il Rifugio dei Larici Innevati</h2>
+      <h2 class="modal-title" id="edit-modal-title">Modifica L'Osservatorio delle Nevi Eterne</h2>
 
       <form onsubmit="saveDayEdit(event)">
-        <input type="hidden" id="edit-day-id" value="dec-21">
+        <input type="hidden" id="edit-day-id" value="dec-23">
 
         <div style="display: flex; gap: 0.8rem; align-items: center; margin-bottom: 1.25rem; background: rgba(255,255,255,0.06); padding: 0.8rem 1rem; border-radius: 12px;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--gold-primary);">Stato Sblocco:</span>
@@ -1516,7 +1521,7 @@
 
       <form onsubmit="handleCreatorLogin(event)">
         <div style="position: relative; margin-bottom: 1.1rem;">
-          <input type="text" id="login-pin-input" class="form-control masked-pin-input" placeholder="••••••••" style="text-align: center; font-size: 1.3rem; letter-spacing: 4px; padding-right: 44px;" required="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true">
+          <input type="text" id="login-pin-input" class="form-control masked-pin-input revealed" placeholder="••••••••" style="text-align: center; font-size: 1.3rem; letter-spacing: 4px; padding-right: 44px;" required="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true">
           <button type="button" onclick="togglePinVisibility()" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #cbd5e1; cursor: pointer; font-size: 1.2rem; padding: 4px;" title="Mostra o nascondi codice">👁️</button>
         </div>
         <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center; padding: 0.8rem;">
@@ -1621,7 +1626,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="show">
+  <div id="toast" class="">
     <span id="toast-icon">✨</span>
     <span id="toast-text">💾 Casella salvata con successo!</span>
   </div>
@@ -2313,9 +2318,9 @@
     "day": 22,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "La Torretta Alpina delle Vedette",
-    "message": "Sorpresa del Giorno 22 di Dicembre nel Regno di Natale!",
+    "message": "“Avrai sentito parlare di me più volte, ma sopratutto mi avrai ascoltato senza sapere affatto il mio nome”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2325,9 +2330,9 @@
     "day": 23,
     "month": "Dic",
     "zone": "village",
-    "unlocked": false,
+    "unlocked": true,
     "title": "L'Osservatorio delle Nevi Eterne",
-    "message": "Sorpresa del Giorno 23 di Dicembre nel Regno di Natale!",
+    "message": "Oggi il regalo ce lo scambiamo in anticipo e per questo ti darò il mio ultimo indizio:\n\n“Non è un’impresa da fare in solitaria,\nserve un complice che condivida l’aria:\nchi sia il prescelto non è certo un mistero,\nbasta che ti volti e hai l’indizio vero”",
     "img": "",
     "link": "",
     "linkLabel": ""
@@ -2345,7 +2350,7 @@
     "linkLabel": ""
   }
 ];
-    let EMBEDDED_DATA_TIMESTAMP = 1797806058576;
+    let EMBEDDED_DATA_TIMESTAMP = 1798040322512;
     /* === EMBEDDED_CALENDAR_DATA_END === */
 
     function generateDefault31Days() {
